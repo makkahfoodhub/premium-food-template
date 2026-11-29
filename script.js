@@ -4,7 +4,7 @@
   const dict = {
     en: {
       navRestaurants:"Restaurants", navMenu:"Menus", navHow:"How it works", orderNow:"Order now",
-      heroEyebrow:"YOUR CRAVINGS, YOUR CHOICE", heroTitle:'More choices.<br><em>One easy order.</em>',
+      heroEyebrow:"FOOD DELIVERY IN MAKKAH", heroTitle:'Food delivery in Makkah.<br><em>More choices. One easy order.</em>',
       heroText:"Browse real restaurant menus supplied by us. Choose food from different restaurants and send one hotel delivery request on WhatsApp.",
       explore:"Explore restaurants", howItWorks:"How it works", hotelDelivery:"Hotel delivery", localService:"Personal ordering service",
       manyRestaurants:"Multiple restaurants", oneCart:"One WhatsApp request", benefit1:"More food choices", benefit1sub:"Browse restaurant menus",
@@ -20,7 +20,7 @@
     },
     ar: {
       navRestaurants:"المطاعم", navMenu:"القوائم", navHow:"كيف نعمل", orderNow:"اطلب الآن",
-      heroEyebrow:"اختر ما تشتهي", heroTitle:'خيارات أكثر.<br><em>طلب واحد سهل.</em>',
+      heroEyebrow:"توصيل الطعام في مكة", heroTitle:'توصيل الطعام في مكة.<br><em>خيارات أكثر. طلب واحد سهل.</em>',
       heroText:"تصفح قوائم المطاعم الحقيقية المضافة. اختر من مطاعم مختلفة وأرسل طلب توصيل واحدًا إلى الفندق عبر واتساب.",
       explore:"استكشف المطاعم", howItWorks:"كيف نعمل", hotelDelivery:"توصيل للفنادق", localService:"خدمة طلب شخصية",
       manyRestaurants:"مطاعم متعددة", oneCart:"طلب واحد عبر واتساب", benefit1:"خيارات طعام أكثر", benefit1sub:"تصفح قوائم المطاعم",
