@@ -57,46 +57,53 @@
 }
 
 
-/* Floating WhatsApp Button */
+
+/* Food Hub Floating WhatsApp Button */
 .floating-whatsapp {
   position: fixed;
-  right: 20px;
-  bottom: 24px;
+  right: 24px;
+  bottom: 32px;
   z-index: 9999;
-  width: 58px;
-  height: 58px;
+
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
-  background: #25D366;
+
+  background: #20C968;
   color: #ffffff;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+
+  border: 5px solid #ffffff;
+  box-shadow: 0 0 0 9px rgba(32, 201, 104, 0.16),
+              0 5px 18px rgba(0, 0, 0, 0.20);
+
   text-decoration: none;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .floating-whatsapp svg {
-  width: 34px;
-  height: 34px;
+  width: 35px;
+  height: 35px;
   display: block;
 }
 
 .floating-whatsapp:hover {
   transform: scale(1.08);
-  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.28);
 }
 
 @media (max-width: 600px) {
   .floating-whatsapp {
-    width: 54px;
-    height: 54px;
-    right: 16px;
-    bottom: 20px;
+    width: 64px;
+    height: 64px;
+    right: 20px;
+    bottom: 28px;
   }
 
   .floating-whatsapp svg {
-    width: 32px;
-    height: 32px;
+    width: 33px;
+    height: 33px;
   }
 }
