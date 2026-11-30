@@ -58,7 +58,7 @@
     $("menuGrid").innerHTML = restaurants.map(r => `
       <article class="food-card restaurant-menu-card" id="restaurant-${r.id}">
         <div class="restaurant-menu-heading"><div><span class="restaurant-label">${lang === "ar" ? (r.categoryAr || r.category) : r.category}</span><h3>${r.name}</h3></div><a class="small-order-link" href="#order" data-restaurant="${r.name}">${t("orderFrom")} ↗</a></div>
-        <div class="menu-image-stack">${(r.menuImages || []).map((src, i) => `<a class="menu-image-link" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${r.name} menu page ${i+1}" loading="lazy"><span>${t("viewMenu")}</span></a>`).join("") || `<p>${t("noMenu")}</p>`}</div>
+        <div class="menu-image-stack">${(r.menuImages || []).map((src, i) => `<a class="menu-image-link" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${r.name} restaurant menu in Makkah, page ${i+1}" loading="lazy"><span>${t("viewMenu")}</span></a>`).join("") || `<p>${t("noMenu")}</p>`}</div>
       </article>`).join("");
     document.querySelectorAll("[data-restaurant]").forEach(link => link.addEventListener("click", () => {
       const box = $("orderForm");
