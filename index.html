@@ -40,6 +40,46 @@
     @media(max-width:700px){.restaurant-strip{grid-template-columns:repeat(2,1fr);gap:9px}.restaurant-tile{padding:12px 9px;gap:8px}.restaurant-logo{width:37px;height:37px}}
     @media(max-width:420px){.restaurant-tile strong{font-size:10px}.restaurant-tile small{font-size:8px}}
   </style>
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://makkahfoodhub.github.io/premium-food-template/#organization",
+      "name": "Food Hub",
+      "url": "https://makkahfoodhub.github.io/premium-food-template/",
+      "description": "A personal food ordering and hotel delivery service in Makkah, Saudi Arabia."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://makkahfoodhub.github.io/premium-food-template/#website",
+      "url": "https://makkahfoodhub.github.io/premium-food-template/",
+      "name": "Food Hub",
+      "publisher": {
+        "@id": "https://makkahfoodhub.github.io/premium-food-template/#organization"
+      },
+      "inLanguage": ["en", "ar"]
+    },
+    {
+      "@type": "Service",
+      "name": "Food Delivery in Makkah",
+      "serviceType": "Restaurant food pickup and hotel delivery",
+      "description": "Choose food from multiple restaurant menus and request delivery to your hotel in Makkah. Order confirmation is handled through WhatsApp.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Makkah"
+      },
+      "provider": {
+        "@id": "https://makkahfoodhub.github.io/premium-food-template/#organization"
+      },
+      "url": "https://makkahfoodhub.github.io/premium-food-template/"
+    }
+  ]
+}
+</script>
+
 </head>
 <body>
   <div class="announcement" id="announcement">Multiple restaurants. One easy order. • Delivered to your hotel.</div>
