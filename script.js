@@ -16,7 +16,20 @@
       howText:"Choose dishes from the menu images, write your order with hotel details and send it. We confirm availability and the delivery service charge with you on WhatsApp before purchasing.",
       startOrder:"Start your order", ctaEyebrow:"READY TO ORDER?", ctaTitle:"Your favourites,<br>from more than one place.", browse:"Browse restaurants",
       footerText:"Your food, picked up and delivered with care.", rights:"All rights reserved.", viewMenu:"View menu image", orderFrom:"Order request",
-      noMenu:"No menu image has been added yet."
+      noMenu:"No menu image has been added yet.",
+faqTitle:"Frequently asked questions",
+faqIntro:"Everything you need to know about Food Hub.",
+faqQ1:"Do you deliver food to hotels in Makkah?",
+faqA1:"Yes. Food Hub provides food pickup and delivery requests for hotels in Makkah.",
+faqQ2:"How can I place an order?",
+faqA2:"Browse restaurant menus, write your food order and hotel details, then send your request through WhatsApp.",
+faqQ3:"Can I order from multiple restaurants?",
+faqA3:"Yes. You can request food from multiple restaurant menus in one WhatsApp order.",
+faqQ4:"How much is the delivery service charge?",
+faqA4:"The service charge depends on the distance to your hotel. We confirm the final charge on WhatsApp before purchasing.",
+faqQ5:"Are food prices and availability guaranteed?",
+faqA5:"No. Restaurant prices and item availability may change. We confirm them before purchasing."
+
     },
     ar: {
       navRestaurants:"المطاعم", navMenu:"القوائم", navHow:"كيف نعمل", orderNow:"اطلب الآن",
@@ -32,7 +45,20 @@
       howText:"اختر الأطباق من صور القوائم، واكتب طلبك وبيانات الفندق ثم أرسله. نؤكد التوفر ورسوم التوصيل عبر واتساب قبل الشراء.",
       startOrder:"ابدأ طلبك", ctaEyebrow:"هل أنت مستعد للطلب؟", ctaTitle:"مفضلاتك من<br>أكثر من مطعم.", browse:"تصفح المطاعم",
       footerText:"نستلم طعامك ونوصله إليك بعناية.", rights:"جميع الحقوق محفوظة.", viewMenu:"عرض صورة القائمة", orderFrom:"طلب الطعام",
-      noMenu:"لم تتم إضافة صورة قائمة بعد."
+      noMenu:"لم تتم إضافة صورة قائمة بعد.",
+faqTitle:"الأسئلة الشائعة",
+faqIntro:"كل ما تحتاج إلى معرفته عن Food Hub.",
+faqQ1:"هل توصلون الطعام إلى الفنادق في مكة؟",
+faqA1:"نعم، نوفر خدمة استلام الطعام وتوصيله إلى الفنادق في مكة.",
+faqQ2:"كيف يمكنني تقديم طلب؟",
+faqA2:"تصفح قوائم المطاعم واكتب طلبك وبيانات الفندق ثم أرسل الطلب عبر واتساب.",
+faqQ3:"هل يمكنني الطلب من عدة مطاعم؟",
+faqA3:"نعم، يمكنك طلب الطعام من قوائم عدة مطاعم في طلب واحد عبر واتساب.",
+faqQ4:"كم تبلغ رسوم خدمة التوصيل؟",
+faqA4:"تعتمد رسوم الخدمة على المسافة إلى الفندق، ونؤكد الرسوم النهائية عبر واتساب قبل الشراء.",
+faqQ5:"هل أسعار الطعام والتوفر مضمونان؟",
+faqA5:"لا، قد تتغير الأسعار ومدى توفر الأصناف. نؤكد ذلك قبل الشراء."
+
     }
   };
   const restaurants = cfg.restaurants || [];
