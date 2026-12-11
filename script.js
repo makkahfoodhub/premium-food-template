@@ -36,7 +36,20 @@ seoP1:"Looking for convenient food delivery to your hotel in Makkah? Food Hub he
 seoP2:"Browse menus from restaurants including Al Romansiah, KFC, McDonald's, Pizza Hut and other available restaurants. Choose your dishes, provide your hotel details and send one order request through WhatsApp.",
 seoP3:"Food Hub is an independent food pickup and hotel delivery service. We confirm restaurant availability and the distance-based service charge with you on WhatsApp before purchasing your food.",
 seoH3:"How Food Hub works",
-seoP4:"Choose your restaurant and food, send your order with your hotel information, and wait for confirmation. We arrange the restaurant pickup and hotel delivery."
+seoP4:"Choose your restaurant and food, send your order with your hotel information, and wait for confirmation. We arrange the restaurant pickup and hotel delivery.",
+orderSectionTitle:"Send your order request.",
+orderSectionIntro:"Write the restaurant names, dishes and quantities from the menus above. You can include items from multiple restaurants in one request.",
+customerLabel:"Your name",
+hotelLabel:"Hotel name",
+roomLabel:"Room number",
+foodOrderLabel:"Your food order",
+notesLabel:"Notes (optional)",
+feeNote:"Delivery service charge depends on the hotel distance. We will confirm the fee and food availability on WhatsApp before purchase.",
+sendOrder:"Send order request on WhatsApp",
+customerPlaceholder:"Name",
+hotelPlaceholder:"Hotel name",
+orderPlaceholder:"Example: Al Romansiah — Chicken Mandi × 1",
+notesPlaceholder:"Any special instructions"
 
 
     },
@@ -74,8 +87,21 @@ seoP1:"هل تبحث عن خدمة توصيل الطعام إلى فندقك ف�
 seoP2:"تصفح قوائم مطاعم مثل الرومانسية وKFC وماكدونالدز وبيتزا هت وغيرها من المطاعم المتاحة. اختر أطباقك وأدخل بيانات الفندق وأرسل طلبك عبر واتساب.",
 seoP3:"Food Hub خدمة مستقلة لاستلام الطعام وتوصيله إلى الفنادق. نؤكد توفر الطعام ورسوم الخدمة حسب المسافة عبر واتساب قبل الشراء.",
 seoH3:"كيف تعمل خدمة Food Hub؟",
-seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيانات الفندق وانتظر التأكيد. نقوم باستلام الطعام من المطعم وترتيب توصيله إلى الفندق."
+seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيانات الفندق وانتظر التأكيد. نقوم باستلام الطعام من المطعم وترتيب توصيله إلى الفندق.",
 
+orderSectionTitle:"أرسل طلبك",
+orderSectionIntro:"اكتب أسماء المطاعم والأطباق والكميات من القوائم أعلاه. يمكنك طلب الطعام من عدة مطاعم في طلب واحد.",
+customerLabel:"اسمك",
+hotelLabel:"اسم الفندق",
+roomLabel:"رقم الغرفة",
+foodOrderLabel:"طلب الطعام",
+notesLabel:"ملاحظات (اختياري)",
+feeNote:"تعتمد رسوم خدمة التوصيل على المسافة إلى الفندق. سنؤكد الرسوم وتوفر الطعام عبر واتساب قبل الشراء.",
+sendOrder:"إرسال طلب الطعام عبر واتساب",
+customerPlaceholder:"الاسم",
+hotelPlaceholder:"اسم الفندق",
+orderPlaceholder:"مثال: الرومانسية — مندي الدجاج × 1",
+notesPlaceholder:"أي تعليمات خاصة"
 
     }
   };
@@ -94,7 +120,7 @@ seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيا�
   function renderRestaurants() {
     $("restaurantList").innerHTML = restaurants.map(r => `
       <a class="restaurant-tile" href="#restaurant-${r.id}">
-        <span class="restaurant-logo">${r.name.slice(0,1)}</span>
+        <span class="restaurant-logo" role="img" aria-label="${r.name} restaurant logo">${r.name.slice(0,1)}</span>
         <span><strong>${r.name}</strong><small>${lang === "ar" ? (r.categoryAr || r.category) : r.category}</small></span>
       </a>`).join("");
   }
@@ -102,7 +128,7 @@ seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيا�
     $("menuGrid").innerHTML = restaurants.map(r => `
       <article class="food-card restaurant-menu-card" id="restaurant-${r.id}">
         <div class="restaurant-menu-heading"><div><span class="restaurant-label">${lang === "ar" ? (r.categoryAr || r.category) : r.category}</span><h3>${r.name}</h3></div><a class="small-order-link" href="#order" data-restaurant="${r.name}">${t("orderFrom")} ↗</a></div>
-        <div class="menu-image-stack">${(r.menuImages || []).map((src, i) => `<a class="menu-image-link" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${r.name} restaurant menu in Makkah, page ${i+1}" loading="lazy"><span>${t("viewMenu")}</span></a>`).join("") || `<p>${t("noMenu")}</p>`}</div>
+        <div class="menu-image-stack">${(r.menuImages || []).map((src, i) => `<a class="menu-image-link" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${r.name} restaurant menu in Makkah, page ${i+1}" loading="lazy" decoding="async"><span>${t("viewMenu")}</span></a>`).join("") || `<p>${t("noMenu")}</p>`}</div>
       </article>`).join("");
     document.querySelectorAll("[data-restaurant]").forEach(link => link.addEventListener("click", () => {
       const box = $("orderForm");
