@@ -161,15 +161,27 @@ document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
     event.preventDefault();
     if (!number) { alert("WhatsApp number is missing in config.js."); return; }
     const data = new FormData(event.currentTarget);
-    const msg = [
-      "Hello Food Hub! I would like to place a hotel food delivery request.",
-      `Name: ${data.get("customer")}`,
-      `Hotel: ${data.get("hotel")}`,
-      `Room: ${data.get("room") || "Not provided"}`,
-      "Food order:", data.get("order"),
-      data.get("notes") ? `Notes: ${data.get("notes")}` : "",
-      "Please confirm item availability and the final distance-based service charge before purchase."
-    ].filter(Boolean).join("\n");
+    
+const msg = lang === "ar" ? [
+  "مرحباً Food Hub! أريد طلب توصيل الطعام إلى الفندق.",
+  `الاسم: ${data.get("customer")}`,
+  `الفندق: ${data.get("hotel")}`,
+  `رقم الغرفة: ${data.get("room") || "غير محدد"}`,
+  "طلب الطعام:",
+  data.get("order"),
+  data.get("notes") ? `ملاحظات: ${data.get("notes")}` : "",
+  "يرجى تأكيد توفر الأصناف ورسوم الخدمة النهائية حسب المسافة قبل الشراء."
+] : [
+  "Hello Food Hub! I would like to place a hotel food delivery request.",
+  `Name: ${data.get("customer")}`,
+  `Hotel: ${data.get("hotel")}`,
+  `Room: ${data.get("room") || "Not provided"}`,
+  "Food order:",
+  data.get("order"),
+  data.get("notes") ? `Notes: ${data.get("notes")}` : "",
+  "Please confirm item availability and the final distance-based service charge before purchase."
+].filter(Boolean).join("\n");
+
     const url = `https://wa.me/${number}?text=${encodeURIComponent(msg)}`;
     window.location.href = url;
   });
