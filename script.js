@@ -28,7 +28,16 @@ faqA3:"Yes. You can request food from multiple restaurant menus in one WhatsApp 
 faqQ4:"How much is the delivery service charge?",
 faqA4:"The service charge depends on the distance to your hotel. We confirm the final charge on WhatsApp before purchasing.",
 faqQ5:"Are food prices and availability guaranteed?",
-faqA5:"No. Restaurant prices and item availability may change. We confirm them before purchasing."
+faqA5:"No. Restaurant prices and item availability may change. We confirm them before purchasing.",
+
+seoEyebrow:"FOOD HUB • MAKKAH",
+seoTitle:"Food Delivery to Hotels in Makkah",
+seoP1:"Looking for convenient food delivery to your hotel in Makkah? Food Hub helps you request food from multiple restaurant menus and arrange delivery to your hotel.",
+seoP2:"Browse menus from restaurants including Al Romansiah, KFC, McDonald's, Pizza Hut and other available restaurants. Choose your dishes, provide your hotel details and send one order request through WhatsApp.",
+seoP3:"Food Hub is an independent food pickup and hotel delivery service. We confirm restaurant availability and the distance-based service charge with you on WhatsApp before purchasing your food.",
+seoH3:"How Food Hub works",
+seoP4:"Choose your restaurant and food, send your order with your hotel information, and wait for confirmation. We arrange the restaurant pickup and hotel delivery."
+
 
     },
     ar: {
@@ -57,7 +66,16 @@ faqA3:"نعم، يمكنك طلب الطعام من قوائم عدة مطاعم
 faqQ4:"كم تبلغ رسوم خدمة التوصيل؟",
 faqA4:"تعتمد رسوم الخدمة على المسافة إلى الفندق، ونؤكد الرسوم النهائية عبر واتساب قبل الشراء.",
 faqQ5:"هل أسعار الطعام والتوفر مضمونان؟",
-faqA5:"لا، قد تتغير الأسعار ومدى توفر الأصناف. نؤكد ذلك قبل الشراء."
+faqA5:"لا، قد تتغير الأسعار ومدى توفر الأصناف. نؤكد ذلك قبل الشراء.",
+
+seoEyebrow:"FOOD HUB • MAKKAH",
+seoTitle:"توصيل الطعام إلى الفنادق في مكة",
+seoP1:"هل تبحث عن خدمة توصيل الطعام إلى فندقك في مكة؟ يساعدك Food Hub على طلب الطعام من قوائم عدة مطاعم وترتيب توصيله إلى فندقك.",
+seoP2:"تصفح قوائم مطاعم مثل الرومانسية وKFC وماكدونالدز وبيتزا هت وغيرها من المطاعم المتاحة. اختر أطباقك وأدخل بيانات الفندق وأرسل طلبك عبر واتساب.",
+seoP3:"Food Hub خدمة مستقلة لاستلام الطعام وتوصيله إلى الفنادق. نؤكد توفر الطعام ورسوم الخدمة حسب المسافة عبر واتساب قبل الشراء.",
+seoH3:"كيف تعمل خدمة Food Hub؟",
+seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيانات الفندق وانتظر التأكيد. نقوم باستلام الطعام من المطعم وترتيب توصيله إلى الفندق."
+
 
     }
   };
