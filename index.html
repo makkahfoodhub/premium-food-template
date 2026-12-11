@@ -109,9 +109,47 @@
       <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="menuEyebrow">THE FOOD MENU</span></p><h2 data-i18n="menuTitle">What are you <em>craving?</em></h2></div><p data-i18n="menuIntro">Open the menu images to check available dishes and prices. Prices shown are from the supplied menu images and may change at the restaurant.</p></div>
       <div class="menu-grid restaurant-menu-grid" id="menuGrid"></div>
     </section>
-    <section class="order-section section-wrap" id="order"><div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span><span>HOTEL DELIVERY</span></p><h2>Send your <em>order request.</em></h2></div><p>Write the restaurant names, dishes and quantities from the menus above. You can include items from multiple restaurants in one request.</p></div><form id="orderForm" class="order-form"><label>Your name<input name="customer" required placeholder="Name"></label><label>Hotel name<input name="hotel" required placeholder="Hotel name"></label><label>Room number<input name="room" placeholder="Room number"></label><label class="full-field">Your food order<textarea name="order" required rows="5" placeholder="Example:
-Al Romansiah — Chicken Mandi × 1
-KFC — Zinger meal × 2"></textarea></label><label class="full-field">Notes (optional)<textarea name="notes" rows="2" placeholder="Any special instructions"></textarea></label><p class="fee-note full-field">Delivery service charge depends on the hotel distance. We will confirm the fee and food availability on WhatsApp before purchase. No estimated fee is displayed until the actual zones and prices are confirmed.</p><button class="button button-primary full-field" type="submit">Send order request on WhatsApp ↗</button></form></section>
+    
+<section class="order-section section-wrap" id="order">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow"><span class="eyebrow-line"></span><span>HOTEL DELIVERY</span></p>
+      <h2 data-i18n="orderSectionTitle">Send your order request.</h2>
+    </div>
+    <p data-i18n="orderSectionIntro">Write the restaurant names, dishes and quantities from the menus above. You can include items from multiple restaurants in one request.</p>
+  </div>
+
+  <form id="orderForm" class="order-form">
+    <label>
+      <span data-i18n="customerLabel">Your name</span>
+      <input name="customer" required placeholder="Name" data-i18n-placeholder="customerPlaceholder">
+    </label>
+
+    <label>
+      <span data-i18n="hotelLabel">Hotel name</span>
+      <input name="hotel" required placeholder="Hotel name" data-i18n-placeholder="hotelPlaceholder">
+    </label>
+
+    <label>
+      <span data-i18n="roomLabel">Room number</span>
+      <input name="room" placeholder="Room number">
+    </label>
+
+    <label class="full-field">
+      <span data-i18n="foodOrderLabel">Your food order</span>
+      <textarea name="order" required rows="5" placeholder="Example: Al Romansiah — Chicken Mandi × 1" data-i18n-placeholder="orderPlaceholder"></textarea>
+    </label>
+
+    <label class="full-field">
+      <span data-i18n="notesLabel">Notes (optional)</span>
+      <textarea name="notes" rows="2" placeholder="Any special instructions" data-i18n-placeholder="notesPlaceholder"></textarea>
+    </label>
+
+    <p class="fee-note full-field" data-i18n="feeNote">Delivery service charge depends on the hotel distance. We will confirm the fee and food availability on WhatsApp before purchase.</p>
+
+    <button class="button button-primary full-field" type="submit" data-i18n="sendOrder">Send order request on WhatsApp</button>
+  </form>
+</section>
     <section class="promo section-wrap" id="how"><div class="promo-image"></div><div class="promo-copy"><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="howEyebrow">HOW IT WORKS</span></p><h2 data-i18n="howTitle">You choose.<br><em>We pick it up.</em></h2><p data-i18n="howText">Choose dishes from the available restaurant menus, enter your hotel details and send your order. We confirm availability and the distance-based service charge with you on WhatsApp before purchasing.</p><a class="button button-dark" href="#order" data-i18n="startOrder">Start your order <span>↗</span></a></div></section>
     
 
