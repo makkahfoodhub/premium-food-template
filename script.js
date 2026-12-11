@@ -147,6 +147,12 @@ notesPlaceholder:"أي تعليمات خاصة"
       const key = el.dataset.i18n;
       if (dict[lang][key]) el.innerHTML = dict[lang][key];
     });
+    
+document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+  const key = el.dataset.i18nPlaceholder;
+  if (dict[lang][key]) el.placeholder = dict[lang][key];
+});
+
     renderRestaurants(); renderMenus();
   }
   $("langToggle").addEventListener("click", () => { lang = lang === "en" ? "ar" : "en"; applyLanguage(); });
