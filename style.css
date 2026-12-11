@@ -170,3 +170,32 @@ html[dir="rtl"] .faq-item summary::after {
   right: auto;
   left: 5px;
 }
+
+
+/* FOOD HUB SEO CONTENT */
+.seo-content {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.seo-content-text {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.seo-content-text p {
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: var(--muted, #777);
+}
+
+.seo-content-text h3 {
+  margin-top: 30px;
+  margin-bottom: 14px;
+  font-size: 1.35rem;
+  color: var(--ink, #222);
+}
+
+html[dir="rtl"] .seo-content-text {
+  text-align: right;
+}
