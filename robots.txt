@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makkahfoodhub.github.io/premium-food-template/sitemap.xml
