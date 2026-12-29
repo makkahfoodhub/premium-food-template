@@ -37,6 +37,7 @@ seoP2:"Browse menus from restaurants including Al Romansiah, KFC, McDonald's, Pi
 seoP3:"Food Hub is an independent food pickup and hotel delivery service. We confirm restaurant availability and the distance-based service charge with you on WhatsApp before purchasing your food.",
 seoH3:"How Food Hub works",
 seoP4:"Choose your restaurant and food, send your order with your hotel information, and wait for confirmation. We arrange the restaurant pickup and hotel delivery.",
+seoP5:"Food Hub focuses on independent food pickup and hotel delivery around the Abraj Al Bait (Clock Tower) area and nearby hotels in central Makkah.",
 orderSectionTitle:"Send your order request.",
 orderSectionIntro:"Write the restaurant names, dishes and quantities from the menus above. You can include items from multiple restaurants in one request.",
 customerLabel:"Your name",
@@ -89,7 +90,7 @@ seoP2:"تصفح قوائم مطاعم مثل الرومانسية وKFC وماك
 seoP3:"Food Hub خدمة مستقلة لاستلام الطعام وتوصيله إلى الفنادق. نؤكد توفر الطعام ورسوم الخدمة حسب المسافة عبر واتساب قبل الشراء.",
 seoH3:"كيف تعمل خدمة Food Hub؟",
 seoP4:"اختر المطعم والأطباق، وأرسل طلبك مع بيانات الفندق وانتظر التأكيد. نقوم باستلام الطعام من المطعم وترتيب توصيله إلى الفندق.",
-
+seoP5:"تركز خدمة Food Hub على استلام الطعام وتوصيله إلى الفنادق في منطقة أبراج البيت (برج الساعة) والفنادق القريبة في وسط مكة المكرمة.",
 orderSectionTitle:"أرسل طلبك",
 orderSectionIntro:"اكتب أسماء المطاعم والأطباق والكميات من القوائم أعلاه. يمكنك طلب الطعام من عدة مطاعم في طلب واحد.",
 customerLabel:"اسمك",
